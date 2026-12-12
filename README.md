@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36267990/README.md)
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Ran%20Uram&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Science&descSize=16&descAlignY=58" width="100%" />
 
 <p align="center">
