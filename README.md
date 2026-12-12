@@ -1,3 +1,4 @@
+
 # Hi, I'm Ran 👋
 
 ### Computer Science Graduate · Software Developer · AI & Data
@@ -19,6 +20,7 @@ I enjoy taking projects all the way from **idea → implementation → deploymen
 A web platform that aggregates movie screenings from Israeli cinema chains into one place.
 
 **Highlights**
+
 - 🎟️ Live cinema showtimes
 - 🔗 Direct links to ticket purchasing
 - 🔄 Automated scraping and validation
@@ -30,13 +32,31 @@ A web platform that aggregates movie screenings from Israeli cinema chains into 
 `Python` `FastAPI` `React` `TypeScript` `SQLAlchemy` `Docker`
 
 </td>
+<td width="50%" valign="top">
 
+### 🧠 [Brain Tumor Classification from MRI Scans](https://github.com/ranoram24/Brain-Tumor-Classification-from-MRI-Scans)
 
+A deep learning system for classifying brain MRI scans into four diagnostic categories.
 
+**Highlights**
+
+- 🎯 97% test accuracy
+- 📊 0.974 macro F1-score (validation)
+- 📈 0.9988 macro AUC (validation)
+- 🖼️ 18,979 unique MRI images
+- 🔬 Comparison of 8 deep learning models
+- 🏆 EfficientNetB0 selected as the best model
+
+**Tech**
+
+`Python` `CNN` `EfficientNet` `DenseNet` `Transfer Learning` `Computer Vision`
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [RL Escape Rooms](https://github.com/ranoram24/Reinforcement-Learning-Final-Project)
+### 🤖 [RL Escape Rooms](https://github.com/ranoram24/Reinforcement-Learning-Final-Project)
 
 A collection of reinforcement-learning environments where an agent learns to solve progressively harder escape rooms.
 
@@ -53,7 +73,6 @@ A collection of reinforcement-learning environments where an agent learns to sol
 `Python` `PyTorch` `Reinforcement Learning` `Streamlit`
 
 </td>
-
 <td width="50%" valign="top">
 
 ### ✍️ [Handwriting Analysis](https://github.com/ranoram24/Handwriting-OCR-for-Graphology)
