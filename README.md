@@ -31,22 +31,7 @@ A web platform that aggregates movie screenings from Israeli cinema chains into 
 
 </td>
 
-<td width="50%" valign="top">
 
-### 🎙️ [Subtitle Creator](https://github.com/ranoram24/subtitle-creator)
-
-A desktop application for automatically generating synchronized subtitles from video.
-
-**Pipeline**
-
-`Video → Audio → Speech Recognition → Segmentation → SRT`
-
-**Tech**
-
-`Python` `C#` `FFmpeg` `Speech Recognition`
-
-</td>
-</tr>
 
 <tr>
 <td width="50%" valign="top">
