@@ -1,84 +1,45 @@
+Ran Uram
 
-# Ran Uram
+Software developer with a B.Sc. in Computer Science (Data Science & AI track) from Ruppin Academic Center, GPA 95.65.
+I build full-stack applications and backend services, and train deep learning and reinforcement learning models.
 
-Computer Science graduate from Ruppin Academic Center.
-Specialized in Data Science & AI, graduated with a GPA of 95.65.
+I also work as a teaching assistant, grading Computer Science assignments.
 
-Most of my projects are somewhere between software engineering and machine learning. I also teach computer science.
+Currently learning retrieval-augmented generation (embeddings, dense and sparse retrieval, chunking, reranking). I'm working toward a tool for exploring unfamiliar codebases with natural-language queries.
 
-[LinkedIn](https://www.linkedin.com/in/ran-uram)
+LinkedIn
 
-## Selected Work
+Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+On Cinema: live web app that aggregates movie screenings across Israeli cinema chains
+An automated scraping pipeline collects and validates showtimes from multiple sources. The data is served through a REST API to a responsive frontend with filtering by cinema and movie, plus direct ticket links.
+Python FastAPI React TypeScript SQLAlchemy Docker
 
-### [On Cinema ↗](https://github.com/ranoram24/movie-aggragator)
+Brain Tumor Classification: comparison of eight CNN architectures for 4-class MRI classification
+Covers preprocessing, transfer learning and evaluation. Best model: 97% test accuracy, 0.974 macro F1 and 0.9988 macro AUC on validation.
+Python TensorFlow EfficientNet
 
-I wanted a single place to check what's playing in Israeli cinemas, so I built one.
+Reinforcement Learning: Escape Rooms: five custom environments of increasing difficulty
+The environments progress from tabular methods (Value Iteration, SARSA, Q-Learning) to linear function approximation and DQN. Includes a Streamlit interface for running and visualizing agents.
+Python PyTorch Streamlit
 
-Aggregates screenings, showtimes and ticket links using automated web scraping.
+Handwriting Analysis: extracts quantitative features from Hebrew handwriting and signatures for graphological analysis
+Python OpenCV NumPy
 
-`Python` `FastAPI` `React` `TypeScript` `Docker`
+E-Shop: desktop store management system built around OOP design (course grade 100)
+C# .NET WinForms
 
-</td>
-<td width="50%" valign="top">
+Skills
+	
+Languages	Python, C++, C, C#, Java, JavaScript, TypeScript
+Web	React, Next.js, FastAPI, Node.js, REST APIs, web scraping
+ML / Data	PyTorch, TensorFlow, scikit-learn, OpenCV, Pandas, NumPy, FAISS, Matplotlib
+Databases	MySQL, SQL Server, SQLite, Firebase / Firestore, SQLAlchemy
+Tools	Git, Docker, Linux, VS Code, Visual Studio
+Education
 
-### [Brain Tumor Classification ↗](https://github.com/ranoram24/Brain-Tumor-Classification-from-MRI-Scans)
+B.Sc. Computer Science, Ruppin Academic Center: Data Science & AI specialization
+GPA 95.65 · Faculty Excellence Award (Year 1) · Dean's List (Year 2)
+Relevant coursework: Algorithms & Data Structures, Machine Learning, Deep Learning, Reinforcement Learning, Computer Vision, OOP, Databases
 
-An experimental comparison of eight deep learning architectures for MRI classification.
-
-**97% accuracy · 0.974 F1 · 0.9988 AUC**
-
-`Python` `CNN` `EfficientNet` `Transfer Learning`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [RL Escape Rooms ↗](https://github.com/ranoram24/Reinforcement-Learning-Final-Project)
-
-Five custom environments, from simple grid worlds to more complex escape rooms.
-
-Experiments with tabular learning, function approximation and DQN.
-
-`Python` `PyTorch` `Streamlit`
-
-</td>
-<td valign="top">
-
-### [Handwriting Analysis ↗](https://github.com/ranoram24/Handwriting-OCR-for-Graphology)
-
-Computer vision algorithms for extracting features from Hebrew handwriting and signatures.
-
-`Python` `OpenCV` `Image Processing`
-
-</td>
-</tr>
-</table>
-
-[**E-Shop**](https://github.com/ranoram24/E-shop) —
-A desktop shopping management system in C# and Windows Forms.
-
-## Technologies
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,js,ts" />
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,html,css" />
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
-
-<img src="https://skillicons.dev/icons?i=git,docker,firebase,sqlite,linux" />
-
-## Currently
-
-Learning about information retrieval and RAG, with the intention of building a tool for understanding unfamiliar codebases.
-
----
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ranoram24&show_icons=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranoram24&layout=compact&hide_border=true" />
-</p>
+Open to roles in software development, machine learning and data science. Reach me on LinkedIn.
