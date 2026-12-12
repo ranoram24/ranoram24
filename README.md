@@ -1,188 +1,78 @@
 
-# Hi, I'm Ran 👋
+# Hi, I'm Ran
 
-### Computer Science Graduate · Software Developer · AI & Data
+Computer Science graduate interested in software development, machine learning and AI.
 
-I build practical software and AI systems — from deployed web applications to computer vision, reinforcement learning, and speech processing.
+I graduated from Ruppin Academic Center with a B.Sc. in Computer Science, specializing in Data Science and AI, with a final GPA of 95.65/100.
 
-I enjoy taking projects all the way from **idea → implementation → deployment**.
+I enjoy building applications, experimenting with machine learning models and learning new technologies through hands-on projects.
 
----
+## Projects
 
-## 🚀 Featured Projects
+### [On Cinema](https://github.com/ranoram24/movie-aggragator)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A web application that aggregates movie screenings from Israeli cinema chains, with automated scraping, updated showtimes and direct links to ticket purchasing.
 
-### 🎬 [On Cinema](https://github.com/ranoram24/movie-aggragator)
+**Technologies:** Python, FastAPI, React, TypeScript, SQLAlchemy, Docker
 
-A web platform that aggregates movie screenings from Israeli cinema chains into one place.
+### [Brain Tumor Classification from MRI Scans](https://github.com/ranoram24/Brain-Tumor-Classification-from-MRI-Scans)
 
-**Highlights**
+A deep learning project for classifying brain MRI scans into four categories. Compared eight deep learning models, achieving 97% test accuracy with EfficientNetB0.
 
-- 🎟️ Live cinema showtimes
-- 🔗 Direct links to ticket purchasing
-- 🔄 Automated scraping and validation
-- 🏢 Multiple cinema chains
-- ☁️ Deployed online
+**Technologies:** Python, CNNs, Transfer Learning, Computer Vision
 
-**Tech**
+### [Reinforcement Learning – Escape Rooms](https://github.com/ranoram24/Reinforcement-Learning-Final-Project)
 
-`Python` `FastAPI` `React` `TypeScript` `SQLAlchemy` `Docker`
+A collection of five escape room environments with increasing difficulty, solved using different reinforcement learning algorithms, including Value Iteration, SARSA, Q-Learning, linear function approximation and DQN.
 
-</td>
-<td width="50%" valign="top">
+**Technologies:** Python, PyTorch, Streamlit
 
-### 🧠 [Brain Tumor Classification from MRI Scans](https://github.com/ranoram24/Brain-Tumor-Classification-from-MRI-Scans)
+### [Handwriting Analysis](https://github.com/ranoram24/Handwriting-OCR-for-Graphology)
 
-A deep learning system for classifying brain MRI scans into four diagnostic categories.
+A computer vision project for extracting quantitative features from Hebrew handwriting and signatures for graphological analysis.
 
-**Highlights**
+**Technologies:** Python, OpenCV, Image Processing
 
-- 🎯 97% test accuracy
-- 📊 0.974 macro F1-score (validation)
-- 📈 0.9988 macro AUC (validation)
-- 🖼️ 18,979 unique MRI images
-- 🔬 Comparison of 8 deep learning models
-- 🏆 EfficientNetB0 selected as the best model
+### [E-Shop](https://github.com/ranoram24/E-shop)
 
-**Tech**
+A desktop shopping management application developed as part of an Object-Oriented Programming course. Includes buyer and seller management, shopping carts and file-based persistence.
 
-`Python` `CNN` `EfficientNet` `DenseNet` `Transfer Learning` `Computer Vision`
+**Technologies:** C#, .NET Framework, Windows Forms
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Technologies
 
-### 🤖 [RL Escape Rooms](https://github.com/ranoram24/Reinforcement-Learning-Final-Project)
-
-A collection of reinforcement-learning environments where an agent learns to solve progressively harder escape rooms.
-
-**Algorithms**
-
-- Value Iteration
-- SARSA
-- Q-Learning
-- Linear Function Approximation
-- DQN
-
-**Tech**
-
-`Python` `PyTorch` `Reinforcement Learning` `Streamlit`
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ [Handwriting Analysis](https://github.com/ranoram24/Handwriting-OCR-for-Graphology)
-
-Computer vision system for extracting quantitative features from Hebrew handwriting and signatures.
-
-**Focus**
-
-- Image preprocessing
-- Handwriting feature extraction
-- Signature analysis
-- Computer vision pipelines
-
-**Tech**
-
-`Python` `OpenCV` `Computer Vision` `Image Processing`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧑‍💻 About Me
-
-```python
-ran = {
-    "degree": "B.Sc. Computer Science",
-    "focus": ["Software Engineering", "AI", "Data Science"],
-    "interests": [
-        "Machine Learning",
-        "Computer Vision",
-        "Backend Development",
-        "Full-Stack Development",
-        "Reinforcement Learning"
-    ],
-    "currently_building": "Subtitle Creator",
-    "goal": "Build useful things and understand how they work."
-}
-```
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
+**Languages**
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,c,cs,java,js,ts" />
 </p>
 
-### Web & Backend
+**Web & Backend**
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,fastapi,nodejs,html,css" />
 </p>
 
-### AI & Data
+**Machine Learning & Data**
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
 
-`Pandas` · `NumPy` · `Scikit-learn` · `SQLAlchemy`
+Pandas, NumPy, SQLAlchemy, SQL
 
-### Tools
+**Tools**
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,github" />
 </p>
 
----
+## Currently Learning
 
-## 📊 What I Like Building
+- Retrieval-Augmented Generation (RAG)
+- Vector databases and semantic search
+- Information retrieval
 
-```text
-Software Engineering
-├── Backend APIs
-├── Full-Stack Applications
-├── Automation
-└── Data Pipelines
+## Contact
 
-Artificial Intelligence
-├── Machine Learning
-├── Computer Vision
-├── Reinforcement Learning
-└── Speech Processing
-```
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ranoram24&show_icons=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranoram24&layout=compact&hide_border=true" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p>
-<a href="https://www.linkedin.com/in/ran-uram">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-</p>
-
----
-
-<p align="center">
-<b>Always building. Always learning.</b>
-</p>
+[LinkedIn](https://www.linkedin.com/in/ran-uram)
